@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timber & Grain Studio | Handcrafted Luxury Woodwork</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo"><a href="#" style="color: var(--accent); text-decoration: none; font-weight: 700; font-size: 1.2rem;">TIMBER & GRAIN</a></div>
+        <div class="nav-links">
+            <span class="nav-item" onclick="openDrawer('collections')">Collections</span>
+            <span class="nav-item" onclick="openDrawer('commissions')">Custom Commissions</span>
+            <span class="nav-item" onclick="openDrawer('craftsmanship')">Craftsmanship & Woods</span>
+            <span class="nav-item" onclick="openDrawer('about')">About Us</span>
+            <span class="nav-item" onclick="openDrawer('contact')">Contact</span>
+        </div>
+        <div class="nav-actions">
+            <span class="nav-item" onclick="toggleCart()">Cart (<span id="cart-count">0</span>)</span>
+        </div>
+    </nav>
+
+    <div class="drawer-overlay" id="drawer-overlay" onclick="closeAllDrawers()"></div>
+
+    <!-- Drawers -->
+    <div id="collections" class="drawer">
+        <h2>Collections</h2>
+        <p>Explore our curated series of heirloom-quality pieces.</p>
+    </div>
+    <div id="commissions" class="drawer">
+        <h2>Custom Commissions</h2>
+        <p>Bring your vision to life with bespoke woodworking.</p>
+    </div>
+    <div id="craftsmanship" class="drawer">
+        <h2>Craftsmanship & Woods</h2>
+        <p>The finest materials, sourced sustainably and worked by hand.</p>
+    </div>
+    <div id="about" class="drawer">
+        <h2>About Us</h2>
+        <p>A legacy of precision and passion in every grain.</p>
+    </div>
+    <div id="contact" class="drawer">
+        <h2>Contact</h2>
+        <form id="contact-form">
+            <input type="text" placeholder="Name" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Your Message" rows="4"></textarea>
+            <button class="btn" type="submit">Send Inquiry</button>
+        </form>
+    </div>
+
+    <!-- Cart Drawer -->
+    <div id="cart-drawer" class="cart-drawer">
+        <h2>Your Selection</h2>
+        <div id="cart-items"></div>
+        <hr style="border: 0; border-top: 1px solid var(--border); margin: 1rem 0;">
+        <div style="display: flex; justify-content: space-between; font-weight: 600;">
+            <span>Subtotal</span>
+            <span id="cart-subtotal">$0.00</span>
+        </div>
+        <button class="btn" style="width: 100%; margin-top: 2rem;">Checkout</button>
+    </div>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content container">
+                <h1>Timeless Artistry,<br>Carved in Wood.</h1>
+                <p>Exquisite, handcrafted furniture and decor designed to last generations.</p>
+                <button class="btn" style="margin-top: 2rem;" onclick="document.getElementById('catalog').scrollIntoView({behavior:'smooth'})">Explore Catalog</button>
+            </div>
+        </section>
+
+        <section id="catalog" class="catalog container">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h2 style="font-size: 2.5rem;">The Collection</h2>
+                <p>Handpicked pieces from our studio.</p>
+            </div>
+            <div class="grid" id="product-grid">
+                <!-- Products will be injected via app.js -->
+            </div>
+        </section>
+
+        <footer style="padding: 4rem 0; text-align: center; border-top: 1px solid var(--border);">
+            <p>&copy; 2026 Timber & Grain Studio. All rights reserved.</p>
+        </footer>
+    </main>
+
+    <!-- Spec Modal -->
+    <div id="spec-modal" class="modal">
+        <div class="modal-content">
+            <h2 id="modal-title"></h2>
+            <p id="modal-desc"></p>
+            <div id="modal-specs" style="margin: 1rem 0; font-size: 0.9rem;"></div>
+            <button class="btn btn-outline" onclick="closeModal()">Close</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
+    <!-- Spec Modal -->
+    <div id="spec-modal" class="modal">
+        <div class="modal-content">
+            <h2 id="modal-title"></h2>
+            <p id="modal-desc"></p>
+            <div id="modal-specs" style="margin: 1rem 0; font-size: 0.9rem;"></div>
+            <button class="btn btn-outline" onclick="closeModal()">Close</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
